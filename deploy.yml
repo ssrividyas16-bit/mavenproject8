@@ -1,0 +1,8 @@
+---
+ - name: deploy jar file
+   hosts: localhost
+   tasks:
+   - name: copy jar file
+     copy:
+       src: target/mavenproject8-1.0-SNAPSHOT.jar
+       dest: /home/srividya/mavenproject8-1.0-SNAPSHOT.jar
